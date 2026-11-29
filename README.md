@@ -7,7 +7,9 @@ An internal assistant for a fictional electronics retailer, **Brightcart**. It a
 
 A **LangGraph** state machine decides which source a question needs, checks its own retrieval, repairs failing SQL, verifies the final answer is grounded, and remembers the conversation. It runs on **Google Gemini** or a **local Ollama model**.
 
-> Project 3 of 3 in a RAG portfolio:
+![AgentRAG demo](docs/demo.png)
+
+> Project 3 of 4 in a RAG portfolio:
 > **DocuChat** (core RAG) → **HybridRAG** (hybrid search, reranking, evaluation) → **AgentRAG** (this one).
 
 ## The graph
